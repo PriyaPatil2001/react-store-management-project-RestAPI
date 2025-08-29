@@ -1,0 +1,34 @@
+{
+  "products": [
+    {
+      "id": "prod01",
+      "productName": "keyboard",
+      "description": "Wireless keyboard, accessories",
+      "category": "Electronics",
+      "price": "1000",
+      "quantity": 100,
+      "supplier": "HP pvlt ",
+      "inStock": true
+    },
+    {
+      "id": "3893",
+      "productName": "mouse",
+      "description": "Wireless ",
+      "category": "Electronic ",
+      "price": "1200",
+      "quantity": "200",
+      "supplier": "dell",
+      "inStock": false
+    },
+    {
+      "id": "c3fa",
+      "productName": "monitor",
+      "description": "with wire",
+      "category": "Electronics",
+      "price": "15000",
+      "quantity": "50",
+      "supplier": "LG",
+      "inStock": true
+    }
+  ]
+}
